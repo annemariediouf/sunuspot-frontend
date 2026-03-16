@@ -1,0 +1,39 @@
+name: sunuspot_app
+description: Découvrez les meilleurs restaurants de Dakar
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  http: ^1.1.0
+  provider: ^6.0.5
+  geolocator: ^10.1.0
+  shared_preferences: ^2.2.2
+  cached_network_image: ^3.3.0
+  flutter_rating_bar: ^4.0.1
+  flutter_polyline_points: ^2.0.0
+  url_launcher: ^6.2.1
+  flutter_map: ^6.0.0
+  latlong2: ^0.9.0
+  image_picker: ^1.0.4
+  animate_do: ^3.1.2        # ✅ POUR FadeInRight, FadeInDown, etc.
+  flutter_animate: ^4.3.0   # ✅ POUR .animate().fadeIn()
+  shimmer: ^3.0.0           # ✅ POUR les skeleton loadersour les skeleton loaders
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/sunuspot-green.png
